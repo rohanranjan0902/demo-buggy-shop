@@ -3,5 +3,5 @@ export function calculateTaxCents(subtotalCents: number, ratePercent: number): n
     throw new Error("Tax rate cannot be negative");
   }
   // Bug: divides by 10 instead of 100
-  return Math.round(subtotalCents * (ratePercent / 10));
+  return Math.round(subtotalCents * (ratePercent / 100));
 }
