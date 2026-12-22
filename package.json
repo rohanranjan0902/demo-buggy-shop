@@ -1,0 +1,9 @@
+{
+  "name": "demo-buggy-shop",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sample e-commerce & utility library with intentional bugs for NightWatch overnight fixing.",
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  }
+}
