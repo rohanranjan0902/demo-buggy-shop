@@ -3,5 +3,5 @@ export function calculateRefundCents(paidCents: number, restockingFeePercent: nu
     throw new Error("Invalid refund parameters");
   }
   // Bug: adds restocking fee instead of deducting it
-  return Math.round(paidCents * (1 + restockingFeePercent / 100));
+  return Math.round(paidCents * (1 - restockingFeePercent / 100));
 }
