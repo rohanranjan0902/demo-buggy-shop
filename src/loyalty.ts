@@ -3,5 +3,5 @@ export function calculateLoyaltyPoints(amountCents: number, multiplier = 1): num
     throw new Error("Invalid loyalty points input");
   }
   // Bug: divides by multiplier instead of multiplying
-  return Math.floor(amountCents / (100 * multiplier));
+  return Math.floor(amountCents / 100) * multiplier;
 }
