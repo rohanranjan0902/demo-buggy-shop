@@ -7,9 +7,9 @@ export function applyGiftCardBalance(totalCents: number, cardBalanceCents: numbe
   if (totalCents < 0 || cardBalanceCents < 0) {
     throw new Error("Amounts cannot be negative");
   }
-  // Bug: allows negative payableCents and loses remaining card balance
+  const appliedDiscountCents = Math.min(totalCents, cardBalanceCents);
   return {
-    payableCents: totalCents - cardBalanceCents,
-    remainingCardCents: Math.max(0, cardBalanceCents - totalCents),
+    payableCents: totalCents - appliedDiscountCents,
+    remainingCardCents: cardBalanceCents - appliedDiscountCents,
   };
 }
