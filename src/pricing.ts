@@ -4,5 +4,5 @@ export function applyDiscountPercent(subtotalCents: number, percent: number, _au
     throw new Error("Discount percent must be between 0 and 100");
   }
   // Bug: adds discount instead of subtracting it
-  return Math.round(subtotalCents * (1 + percent / 100));
+  return Math.round(subtotalCents * (1 - percent / 100));
 }
